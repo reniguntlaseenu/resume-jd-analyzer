@@ -1,0 +1,8 @@
+node_modules
+.next
+.git
+*.backup
+.env
+.env.*
+npm-debug.log*
+README.md

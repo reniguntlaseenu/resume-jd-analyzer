@@ -1,0 +1,52 @@
+backend/.env
+
+# Python environments and cache
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+backend/.env
+
+# Local databases and generated files
+chroma_db/
+backend/logs/
+backend/generated_resumes/
+
+# OS files
+.DS_Store
+backend/.env.docker
+
+# Frontend dependencies and build files
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Uploaded documents and private data
+*.pdf
+*.log
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env.*
+!.env.example
+
+# Private uploaded documents
+backend/documents/uploads/
+backend/generated_resumes/
+documents/
+
+# Backup and temporary source files
+*.bak
+*.backup
+*.backup*
+*.ollama_backup
+*.before-auth-update.backup
+*.ppy
+*.pynano
+
+# Local IDE and OS files
+.DS_Store
