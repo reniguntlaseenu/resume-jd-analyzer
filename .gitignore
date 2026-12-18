@@ -50,3 +50,4 @@ documents/
 
 # Local IDE and OS files
 .DS_Store
+secret keys.txt
